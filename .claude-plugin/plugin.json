@@ -1,0 +1,8 @@
+{
+  "name": "tufte-press",
+  "version": "0.1.0",
+  "description": "Convert markdown files to Tufte-style PDFs via pandoc + pdflatex",
+  "author": {
+    "name": "imsmith"
+  }
+}

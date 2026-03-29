@@ -1,0 +1,63 @@
+---
+documentclass: tufte-book
+classoption:
+  - justified
+  - notoc
+fontsize: 10pt
+header-includes: |
+  \usepackage{tgpagella}
+  \usepackage[T1]{fontenc}
+  \usepackage{microtype}
+  \usepackage{booktabs}
+  \usepackage{longtable}
+  \usepackage{xcolor}
+  \usepackage{fancyvrb}
+  \usepackage{listings}
+  \usepackage{courier}
+  \usepackage{newunicodechar}
+  \newunicodechar{⚠}{\textbf{!}}
+  \newunicodechar{💡}{\textbf{*}}
+  \newunicodechar{→}{\ensuremath{\rightarrow}}
+  \newunicodechar{—}{\textemdash}
+  \newunicodechar{…}{\textellipsis}
+  \newunicodechar{✓}{\checkmark}
+  \definecolor{linkcolor}{HTML}{3C3C3C}
+  \definecolor{codecomment}{HTML}{6A6A6A}
+  \definecolor{codekeyword}{HTML}{3B3B3B}
+  \definecolor{rulecolor}{HTML}{CCCCCC}
+  \usepackage{hyperref}
+  \hypersetup{colorlinks=true,linkcolor=linkcolor,urlcolor=linkcolor,citecolor=linkcolor,pdfborder={0 0 0}}
+  \lstset{basicstyle=\ttfamily\small,commentstyle=\color{codecomment}\itshape,keywordstyle=\color{codekeyword}\bfseries,breaklines=true,breakatwhitespace=false,frame=none,xleftmargin=0.5em,xrightmargin=0.5em,aboveskip=1em,belowskip=1em,tabsize=2,showstringspaces=false}
+  \usepackage{framed}
+  \renewenvironment{Shaded}{}{}
+  \renewcommand{\texttt}[1]{{\small\ttfamily #1}}
+  \usepackage{fvextra}
+  \fvset{fontsize=\small,breaklines=true,breakanywhere=true}
+  \DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\small,xleftmargin=0.5em,frame=none,breaklines=true,breakanywhere=true}
+  \makeatletter
+  \let\oldverbatim\verbatim
+  \let\endoldverbatim\endverbatim
+  \renewenvironment{verbatim}{\VerbatimEnvironment\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]}{\end{Verbatim}}
+  \makeatother
+  \usepackage{etoolbox}
+  \AtBeginEnvironment{quote}{\itshape\small\list{}{\leftmargin=1em\rightmargin=0em}\item\relax}
+  \AtEndEnvironment{quote}{\endlist}
+  \setcounter{secnumdepth}{0}
+  \makeatletter
+  \renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}{-1em \@plus -0.2em \@minus -0.1em}{0.5em \@plus 0.1em}{\normalfont\normalsize\sffamily\bfseries}}
+  \makeatother
+  \usepackage{titlesec}
+  \titlespacing*{\chapter}{0pt}{2em}{1em}
+  \titlespacing*{\section}{0pt}{2em}{0.75em}
+  \titlespacing*{\subsection}{0pt}{1.5em}{0.5em}
+  \titlespacing*{\paragraph}{0pt}{0.8em}{0.5em}
+  \titleformat{\chapter}[display]{\huge\sffamily}{}{0pt}{}
+  \titleformat{\section}[hang]{\Large\sffamily\bfseries}{}{0pt}{}
+  \titleformat{\subsection}[hang]{\large\sffamily\bfseries}{}{0pt}{}
+  \titleformat{\paragraph}[hang]{\normalfont\normalsize\sffamily\bfseries}{}{0pt}{}
+  \titleformat{\subparagraph}[hang]{\normalfont\normalsize\sffamily\itshape}{}{0pt}{}
+  \titlespacing*{\subparagraph}{0pt}{0.8em}{0.3em}
+  \geometry{left=1in,textwidth=4.5in,marginparsep=0.35in,marginparwidth=2in}
+  \setlength{\emergencystretch}{3em}
+  \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+---
